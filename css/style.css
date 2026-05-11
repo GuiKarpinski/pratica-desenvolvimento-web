@@ -1,0 +1,72 @@
+* {
+    margin: 0;
+    padding: 0;
+}
+
+.padrao {
+    color: #000;
+    background-color: #FFF;
+}
+
+.dark {
+    color: #FFF;
+    background-color: #222;
+}
+
+header {
+    text-align: center;
+    padding: 20px 10px 40px;
+    background: #00DBDB;
+}
+
+.dark header {
+    background: #00B3B3;
+}
+
+nav {
+    clear: both;
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+}
+
+a {
+    text-decoration: none;
+    padding: 10px 30px;
+    border: solid #006161 1px;
+}
+
+a:link, a:visited {
+    color: #006161;
+}
+
+a:hover {
+    background: #0FF;
+}
+
+.dark a {
+    border: solid #0FF 1px
+}
+
+.dark a:link, .dark a:visited {
+    color: #0FF;
+}
+
+.dark a:hover {
+    background: #006161;
+}
+
+section {
+    margin: 30px 5%;
+
+}
+
+div {
+    margin: 50px 20%;
+}
+
+#trocar {
+    padding: 10px;
+    float: right;
+}
+
