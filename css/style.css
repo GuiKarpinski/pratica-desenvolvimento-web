@@ -1,6 +1,13 @@
 * {
     margin: 0;
     padding: 0;
+    box-sizing: border-box
+}
+
+body {
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
 }
 
 .padrao {
@@ -15,7 +22,7 @@
 
 header {
     text-align: center;
-    padding: 20px 10px 40px;
+    padding: 40px 10px 25px;
     background: #00DBDB;
 }
 
@@ -24,15 +31,26 @@ header {
 }
 
 nav {
-    clear: both;
     display: flex;
-    flex-direction: row;
     justify-content: center;
+    flex-flow: row wrap;
+    padding: 0 0 0 0;
+    border-top: #00DBDB;
+}
+
+.dark nav {
+    border-top: solid #00B3B3;
+}
+
+#trocar {
+    margin: 10px 0 0 10px;
+    padding: 10px;
+    background: #CDCDCD;
 }
 
 a {
     text-decoration: none;
-    padding: 10px 30px;
+    padding: 15px 30px;
     border: solid #006161 1px;
 }
 
@@ -45,7 +63,7 @@ a:hover {
 }
 
 .dark a {
-    border: solid #0FF 1px
+    border: solid #00DBDB 1px
 }
 
 .dark a:link, .dark a:visited {
@@ -65,8 +83,17 @@ div {
     margin: 50px 20%;
 }
 
-#trocar {
-    padding: 10px;
-    float: right;
+
+
+footer {
+    text-align: center;
+    background: #CDCDCD;
+    padding: 10px 0;
+    margin-top: auto;
 }
 
+@media all and (min-width: 35rem) {
+    body {
+        margin: 0 auto;
+    }
+}
